@@ -1,14 +1,24 @@
+![Vlad Lypystii — Senior Webflow & Frontend Developer](assets/banner.svg)
+
 # Hi, I'm Vlad 👋
 
-**Senior Webflow & Frontend Developer** · Kyiv, Ukraine · open to new projects
-
-`5+ years` · `100+ projects shipped` · `120+ developers mentored` · `SaaS · AI · Fintech · VC`
+**Senior Webflow & Frontend Developer** for SaaS, AI, Fintech and VC teams · open to new projects
 
 I take a site from handed-off design to production: architecture, CMS, integrations, animation, QA. Fast delivery, phased launches (P0 → P1 → P2), and sites that keep working after handover.
 
 <p>
   <img src="https://skillicons.dev/icons?i=webflow,html,css,js,ts,react,nextjs,nodejs,cloudflare,workers,figma,git&perline=12" alt="Webflow, HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Cloudflare, Workers, Figma, Git" />
 </p>
+
+## Selected work
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://vladlypystii.com/projects/hire-with-near"><img src="https://vladlypystii.com/projects/hire-with-near/opengraph-image" alt="Hire with Near website" /></a><br/><b><a href="https://vladlypystii.com/projects/hire-with-near">Hire with Near</a></b> — 3.5-year partnership: 128 landing pages moved onto one CMS template</td><td width="50%" valign="top"><a href="https://vladlypystii.com/projects/heron-data"><img src="https://vladlypystii.com/projects/heron-data/opengraph-image" alt="Heron Data website" /></a><br/><b><a href="https://vladlypystii.com/projects/heron-data">Heron Data</a></b> — AI document intelligence for banks and lenders</td></tr>
+<tr><td width="50%" valign="top"><a href="https://vladlypystii.com/projects/coinledger"><img src="https://vladlypystii.com/projects/coinledger/opengraph-image" alt="CoinLedger website" /></a><br/><b><a href="https://vladlypystii.com/projects/coinledger">CoinLedger</a></b> — Crypto tax tool: conversion site + hundreds of evergreen guides</td><td width="50%" valign="top"><a href="https://vladlypystii.com/projects/flex"><img src="https://vladlypystii.com/projects/flex/opengraph-image" alt="Flex website" /></a><br/><b><a href="https://vladlypystii.com/projects/flex">Flex</a></b> — Fintech: business banking and credit, told in motion</td></tr>
+<tr><td width="50%" valign="top"><a href="https://vladlypystii.com/projects/oleria"><img src="https://vladlypystii.com/projects/oleria/opengraph-image" alt="Oleria website" /></a><br/><b><a href="https://vladlypystii.com/projects/oleria">Oleria</a></b> — Identity-security flagship site for the launch out of stealth</td><td width="50%" valign="top"><a href="https://vladlypystii.com/projects/lvm-stadion"><img src="https://vladlypystii.com/projects/lvm-stadion/opengraph-image" alt="LVM-Preußenstadion website" /></a><br/><b><a href="https://vladlypystii.com/projects/lvm-stadion">LVM-Preußenstadion</a></b> — Home of SC Preußen Münster: fans, sponsors, community</td></tr>
+</table>
+
+More case studies → [vladlypystii.com/projects](https://vladlypystii.com/projects)
 
 ## What I build
 
@@ -33,7 +43,7 @@ I take a site from handed-off design to production: architecture, CMS, integrati
 | Tool | What it does |
 |---|---|
 | [**image-optimizer**](https://github.com/oxmin-dev28/image-optimizer) | Local image, video, SVG and Lottie compression — before/after UI + CLI |
-| **QA Overlay** | Chrome extension for accessibility & QA audits: axe-core plus Webflow-specific checks, keyboard and reader tests, breakpoints, sitemap-wide audits, exportable reports |
+| [**QA Overlay**](https://github.com/oxmin-dev28/qa-overlay-extension) | Chrome extension for accessibility & QA audits: axe-core plus Webflow-specific checks, keyboard and reader tests, breakpoints, sitemap-wide audits, exportable reports |
 
 ## How I work
 
