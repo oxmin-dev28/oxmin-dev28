@@ -2,7 +2,7 @@
 
 # Hi, I'm Vlad 👋
 
-**Senior Webflow & Frontend Developer** for SaaS, AI, Fintech and VC teams · open to new projects
+**Senior Webflow & Frontend Developer** for B2B & B2C companies · open to new projects
 
 I take a site from handed-off design to production: architecture, CMS, integrations, animation, QA. Fast delivery, phased launches (P0 → P1 → P2), and sites that keep working after handover.
 
